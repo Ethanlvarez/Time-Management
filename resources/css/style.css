@@ -1,0 +1,87 @@
+body {
+  background: #3f3f3f;
+  color: rgb(58, 194, 248);
+  padding: 25px;
+  font-family: Inter, sans-serif;
+  height: 100vh;
+}
+
+header {
+  height: 10%;
+  font-size: 1.75em;
+}
+
+main {
+  height: 80%;
+}
+table {
+  border: 10px solid skyblue;
+  width: 1000px;
+  height: 500px;
+  font-size: 1.5em;
+  float: right;
+  padding: 20px;
+  text-align: center;
+  margin: 10px 10px;
+  border-collapse: collapse;
+}
+
+#tasktable {
+display: flex;
+}
+
+.container {
+  border: 5px solid skyblue;
+}
+
+.submitbutton {
+  background-color: black;
+  color: skyblue;
+  font-size: 1em;
+}
+
+.submitbutton:hover {
+  background-color: skyblue;
+  color: black;
+  cursor: pointer;
+  transition-property: background-color, color;
+  transition-duration: 1s;
+}
+
+#taskname {
+background-color: skyblue;
+font-size: 1em;
+display: flex;
+}
+
+#taskdesc {
+background-color: skyblue;
+font-size: 1em;
+display: flex;
+}
+
+.taskname {
+  font-size: 1.3em;
+}
+
+.taskdesc {
+  font-size: 1.3em;
+  position: relative;
+}
+
+footer {
+  border: 10px solid skyblue;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 20px 20px;
+  width: 170px;
+  height: 10%;
+}
+
+/*testing media queries*/
+
+@media only screen and (max-width: 430px) {
+  table {
+    border: 10px solid yellow;
+  }
+}
