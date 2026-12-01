@@ -3,7 +3,9 @@ body {
   color: rgb(58, 194, 248);
   padding: 25px;
   font-family: Inter, sans-serif;
-  height: 100vh;
+  width: 99vw;
+  display: flex;
+  flex-wrap: wrap;
 }
 
 header {
@@ -12,7 +14,7 @@ header {
 }
 
 main {
-  height: 80%;
+  width: 100%;
 }
 table {
   border: 10px solid skyblue;
@@ -35,14 +37,14 @@ display: flex;
 }
 
 .submitbutton {
-  background-color: black;
+  background-color: #3f3f3f;
   color: skyblue;
   font-size: 1em;
 }
 
 .submitbutton:hover {
   background-color: skyblue;
-  color: black;
+  color: #3f3f3f;
   cursor: pointer;
   transition-property: background-color, color;
   transition-duration: 1s;
@@ -56,7 +58,7 @@ display: flex;
 
 #taskdesc {
 background-color: skyblue;
-font-size: 1em;
+font-size: 1.3em;
 display: flex;
 }
 
@@ -69,13 +71,22 @@ display: flex;
   position: relative;
 }
 
+#taskSubmit{
+  border-radius: 10px;
+  padding: 10px;
+  margin: 20px 20px;
+  width: 170px;
+  height: 28%;
+}
+
 footer {
   border: 10px solid skyblue;
   border-radius: 10px;
   padding: 10px;
   margin: 20px 20px;
   width: 170px;
-  height: 10%;
+  height: 8%;
+
 }
 
 /*testing media queries*/
