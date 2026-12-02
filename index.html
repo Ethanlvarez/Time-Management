@@ -25,9 +25,9 @@
           </thead>
           <tbody>
             <tr>
-              <td class='container'>placeholder</td>
-              <td class='container'>placeholder2</td>
-              <td class='container'>placeholder3</td>
+              <td id='nameData' class='container'>placeholder</td>
+              <td id='descData' class='container'>placeholder2</td>
+              <td id='dateData' class='container'>placeholder3</td>
             </tr>
           </tbody>
           <tfoot>
@@ -39,18 +39,19 @@
         </table>
       </section>
     <section id="taskSubmit">
-      <form>
-        <label for="taskname" class="taskname">Task Name:</label>
-        <input type="text" id="taskname">
+      <form id="taskForm">
+        <label for="taskName" class="taskName">Task Name:</label>
+        <input type="text" id="nameInput">
 <br>
-        <label for="taskdesc" class="taskdesc">Task Description:</label>
-        <textarea id="taskdesc" rows="3" cols="40"></textarea>
+        <label for="taskDesc" class="taskDesc">Task Description:</label>
+        <textarea id="taskDesc" rows="3" cols="40"></textarea>
         <input class="submitbutton" type="submit">
         </form>  
       </section>
     </main>
     <footer>
-      <h3>placeholder footer</h3>
+      <h3>Created by Ethan Alvarez</h3>
     </footer>
   </body>
 </html>
+<script src="./resources/script.js" defer></script>
